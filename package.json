@@ -1,0 +1,12 @@
+{
+  "name": "csvstats-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Wyatt Parker",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/parse.ts && node --experimental-strip-types --check src/stats.ts && node --experimental-strip-types --check tests/parse.test.ts && node --experimental-strip-types --check tests/stats.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
